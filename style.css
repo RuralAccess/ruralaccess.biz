@@ -111,3 +111,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .hero .wrap { padding: 48px 20px; }
   .brand img { height: 32px; }
 }
+.contact .small { margin-top: 14px; font-size: .9rem; opacity: .8; }
+.site-header { scroll-margin-top: 0; }
+#contact { scroll-margin-top: 72px; }

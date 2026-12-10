@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -26,7 +26,7 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="logo.png" alt="Rural Access"></a>
-      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <a href="index.html">Home</a>
         <a href="services.html">What We Do</a>
@@ -48,8 +48,8 @@
       <div class="wrap">
         <p class="eyebrow">Our Vision</p>
         <h2>Bridging the gaps between development and private sector organizations</h2>
-        <p>Our vision is to create a cost-effective business organization that partners with development and private sector organizations and bridges the gaps between them. Its mission is to serve the national and international development agencies with private sector development consultancy, research services, implementation, human resource development and Monitoring &amp; Evaluation (M&amp;E) operations for various projects and programs. The core team of private sector development professionals with years of experience and expert associates in various fields is ideally positioned to deliver quality consultancy services and execution of projects.</p>
-        <p>The unique value proposition to our future client is that we offer optimum utilization of their time and money with quality consultancy and execution services with the key focus to clients’ satisfaction, always willing to go extra mile for them. Our marketing strategies are based on meeting the needs of existing and future clients. We do this by stressing on the internal leverage factors, using the business strength of the support organization and understanding the competitive environment. The key strategies are- revenue diversification, including service and industry specialization; fixed fee structure; marketing awareness training.</p>
+        <p class="lead">Our vision is to create a cost-effective business organization that partners with development and private sector organizations and bridges the gaps between them.</p>
+        <p>Our value proposition to clients is optimum use of their time and money: quality consultancy and execution services with a clear focus on client satisfaction, always willing to go the extra mile. We work to a fixed fee structure and specialize by service and industry so clients know exactly what they are getting.</p>
       </div>
     </section>
 
@@ -57,8 +57,12 @@
       <div class="wrap">
         <p class="eyebrow">Who we work with</p>
         <h2>Our target clients</h2>
-        <p>Our target clients are Major development partners that offers comprehensive development programs, particularly those who are working for private sector development and in Gender equity; i.e. Swisscontact, CARE, GTZ, UNDP, ADB, GOB, etc.; existing communication and research agencies who work with both private and development sector; i.e. IRAPL, Unisocial Limited, ACNeilsen Limited, etc.; existing national and international corporate who intend to implement different Corporate Social Responsibility (CSR) activities and also intend to give leverage to development initiatives by collaborating with the development practitioners; i.e. Unilever Bangladesh, Square Group of Companies, GrameenPhone Limited, etc.</p>
-        <p>The organization offers the best management practice through maintaining a qualified and motivated pool of employee. To ensure the quality of service the enterprise sticks to TQM principles. The organization has local offices in the projects area and dedicated staffs for the local offices for the timely implementation of the interventions. The organization is structured both in functional and authoritative manner which enables the employees to follow the management chain of command as well as the functional distribution of work. Rural Access hires the most efficient and qualified professionals for seamless operations of projects.</p>
+        <p>We work with three kinds of organizations, all of whom share an interest in private sector development and gender equity in Bangladesh.</p>
+        <div class="cards cards-3">
+          <div class="card"><h3>Development partners</h3><p>Agencies running comprehensive development programs — e.g. Swisscontact, CARE, GIZ, UNDP, ADB and the Government of Bangladesh.</p></div>
+          <div class="card"><h3>Research &amp; communication agencies</h3><p>Firms that serve both the private and development sectors — e.g. IRAPL, Unisocial Limited, NielsenIQ.</p></div>
+          <div class="card"><h3>Corporates</h3><p>National and international companies implementing CSR programs alongside development practitioners — e.g. Unilever Bangladesh, Square Group, Grameenphone.</p></div>
+        </div>
       </div>
     </section>
 
@@ -79,7 +83,8 @@
       <div class="wrap">
         <p class="eyebrow">How we work</p>
         <h2>Efficient, cost-effective operations across the country</h2>
-        <p>Our local contacts throughout the country enable us to carry out field research and project implementation with efficient and cost-effective operations management. Each member of the operation team goes through extensive orientation and training to ensure delivery of concrete output as per the requirement of clients. We specialize in private sector development with a super goal set to reduce poverty in developing countries like Bangladesh.</p>
+        <p>Our local contacts throughout the country enable us to carry out field research and project implementation with efficient, cost-effective operations management. We maintain local offices in project areas with dedicated staff for timely implementation, and follow TQM principles to ensure quality of service.</p>
+        <p>Every member of the operations team goes through extensive orientation and training to ensure delivery of concrete output to client requirements. We specialize in private sector development, with the overarching goal of reducing poverty in Bangladesh.</p>
         <p><a class="btn-primary" href="contact.html">Get in touch</a></p>
       </div>
     </section>
@@ -87,9 +92,25 @@
 
   <footer>
     <div class="wrap">
-      <span>©2008 - 2026 Rural Access.</span>
-      <span>Dhaka, Bangladesh · <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a></span>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">What We Do</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="foot-meta">
+        <span>©2008 - 2026 Rural Access. Dhaka, Bangladesh.</span>
+        <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a>
+      </div>
     </div>
   </footer>
+  <script>
+    (function(){var b=document.querySelector('.menu-toggle'),n=document.getElementById('nav');
+    function close(){n.classList.remove('open');b.setAttribute('aria-expanded','false');}
+    b.onclick=function(){n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));};
+    n.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+    document.addEventListener('click',function(e){if(!n.contains(e.target)&&e.target!==b)close();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+  </script>
 </body>
 </html>

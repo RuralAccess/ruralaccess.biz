@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -26,7 +26,7 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="logo.png" alt="Rural Access"></a>
-      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <a href="index.html">Home</a>
         <a href="services.html">What We Do</a>
@@ -46,8 +46,8 @@
 
     <section class="prose">
       <div class="wrap">
-        <p class="eyebrow">Questions?</p>
-        <h2>We'd love to hear from you</h2>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Questions? We'd love to hear from you.</h2>
         <p>To get more information about Rural Access, our services, or how we might work together, send us an email and we'll get back to you.</p>
         <div class="contact-grid">
           <div class="card">
@@ -66,9 +66,25 @@
 
   <footer>
     <div class="wrap">
-      <span>©2008 - 2026 Rural Access.</span>
-      <span>Dhaka, Bangladesh · <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a></span>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">What We Do</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="foot-meta">
+        <span>©2008 - 2026 Rural Access. Dhaka, Bangladesh.</span>
+        <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a>
+      </div>
     </div>
   </footer>
+  <script>
+    (function(){var b=document.querySelector('.menu-toggle'),n=document.getElementById('nav');
+    function close(){n.classList.remove('open');b.setAttribute('aria-expanded','false');}
+    b.onclick=function(){n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));};
+    n.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+    document.addEventListener('click',function(e){if(!n.contains(e.target)&&e.target!==b)close();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+  </script>
 </body>
 </html>

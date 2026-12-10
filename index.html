@@ -18,7 +18,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -26,7 +26,7 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="logo.png" alt="Rural Access"></a>
-      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav" id="nav">
         <a href="index.html" class="active">Home</a>
         <a href="services.html">What We Do</a>
@@ -38,6 +38,7 @@
 
   <main id="main">
     <div class="hero">
+      <svg class="hero-art" viewBox="0 0 400 300" aria-hidden="true"><circle cx="330" cy="150" r="140"/><circle cx="330" cy="150" r="95"/><circle cx="330" cy="150" r="50"/></svg>
       <div class="wrap">
         <h1>Rural Access</h1>
         <p>Bridging the gaps between public and private sector development and global development agencies</p>
@@ -50,10 +51,11 @@
       <div class="wrap">
         <p class="eyebrow">Who we are</p>
         <h2>A proud development partner in Bangladesh</h2>
-        <p><strong>Rural Access</strong> is a steadily growing consulting firm located in Dhaka Bangladesh, which enjoys unique reputation in its fight against poverty. In poverty stricken socio-economic context of Bangladesh Rural Access is a proud development partner providing appropriate and sustainable solutions for socio-economic development. The young and energetic members of Rural Access provides development solutions through innovative and affordable ideas, capacity building, proper policy making, suitable institutional reforms through community participations and ensuring sustainable development process through enhancing competitiveness of private sectors.</p>
+        <p class="lead"><strong>Rural Access</strong> is a steadily growing consulting firm in Dhaka, Bangladesh, with a unique reputation in the fight against poverty.</p>
+        <p>In the socio-economic context of Bangladesh, we are a proud development partner providing appropriate and sustainable solutions for socio-economic development. Our young and energetic team delivers development solutions through innovative and affordable ideas, capacity building, sound policy making, institutional reform through community participation, and sustainable development driven by a more competitive private sector.</p>
         <div class="links">
-          <a class="card link-card" href="services.html"><h3>What we do →</h3><p>Our areas of work and our approach.</p></a>
-          <a class="card link-card" href="about.html"><h3>About us →</h3><p>Our vision, mission and who we work with.</p></a>
+          <a class="card link-card" href="services.html"><h3>What we do</h3><p>Our areas of work and our approach.</p></a>
+          <a class="card link-card" href="about.html"><h3>About us</h3><p>Our vision, mission and who we work with.</p></a>
         </div>
       </div>
     </section>
@@ -62,9 +64,25 @@
 
   <footer>
     <div class="wrap">
-      <span>©2008 - 2026 Rural Access.</span>
-      <span>Dhaka, Bangladesh · <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a></span>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">What We Do</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="foot-meta">
+        <span>©2008 - 2026 Rural Access. Dhaka, Bangladesh.</span>
+        <a href="mailto:ReachOut@ruralaccess.biz">ReachOut@ruralaccess.biz</a>
+      </div>
     </div>
   </footer>
+  <script>
+    (function(){var b=document.querySelector('.menu-toggle'),n=document.getElementById('nav');
+    function close(){n.classList.remove('open');b.setAttribute('aria-expanded','false');}
+    b.onclick=function(){n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'));};
+    n.addEventListener('click',function(e){if(e.target.tagName==='A')close();});
+    document.addEventListener('click',function(e){if(!n.contains(e.target)&&e.target!==b)close();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
+  </script>
 </body>
 </html>

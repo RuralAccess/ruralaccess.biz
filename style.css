@@ -119,3 +119,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .contact .small { margin-top: 14px; font-size: .9rem; opacity: .8; }
 .site-header { scroll-margin-top: 0; }
 #contact { scroll-margin-top: 72px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 28px 0 24px; max-width: 760px; }
+.contact-big { font-size: 1.15rem; font-weight: 600; color: var(--green-dark); margin: 0; word-break: break-word; }
+a.contact-big:hover { color: var(--green); }
+.nav .btn.active { color: #fff; background: var(--green-dark); }
